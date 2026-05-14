@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of a creative designer & developer — crafting digital experiences that feel inevitable." />
+  <title>Portfolio — Creative Designer & Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ░░ NAV ░░ -->
+  <nav class="nav" id="nav" aria-label="Primary navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="Home">Awais</a>
+      <ul class="nav__links" role="list">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#work" class="nav__link">Work</a></li>
+        <li><a href="#reel" class="nav__link">Reel</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" aria-label="Toggle menu" id="hamburger">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ░░ MOBILE MENU ░░ -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#work" class="mobile-link">Work</a></li>
+      <li><a href="#reel" class="mobile-link">Reel</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="hero" aria-labelledby="hero-heading">
+    <!-- Ambient particle canvas -->
+    <canvas class="hero__canvas" id="heroCanvas" aria-hidden="true"></canvas>
+    <!-- Radial glow layers -->
+    <div class="hero__glow hero__glow--a" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--b" aria-hidden="true"></div>
+
+    <div class="hero__center">
+      <p class="hero__eyebrow" id="hero-eyebrow">Creative Developer &amp; Video Editor</p>
+
+      <h1 class="hero__headline" id="hero-heading">
+        I build digital<br>experiences that<br>feel <em>premium.</em>
+      </h1>
+
+      <p class="hero__sub">
+        Crafting interfaces and visual stories that leave a lasting impression.
+      </p>
+
+      <a href="#work" class="hero__cta" id="hero-cta">View Work</a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-track">
+        <div class="hero__scroll-thumb"></div>
+      </div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ░░ MARQUEE ░░ -->
+  <div class="marquee-wrapper" aria-hidden="true">
+    <div class="marquee">
+      <div class="marquee__track">
+        <span>Brand Identity</span><span class="dot">·</span>
+        <span>Motion Design</span><span class="dot">·</span>
+        <span>Web Development</span><span class="dot">·</span>
+        <span>Creative Direction</span><span class="dot">·</span>
+        <span>Product Design</span><span class="dot">·</span>
+        <span>Visual Systems</span><span class="dot">·</span>
+        <span>Brand Identity</span><span class="dot">·</span>
+        <span>Motion Design</span><span class="dot">·</span>
+        <span>Web Development</span><span class="dot">·</span>
+        <span>Creative Direction</span><span class="dot">·</span>
+        <span>Product Design</span><span class="dot">·</span>
+        <span>Visual Systems</span><span class="dot">·</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ░░ WORK ░░ -->
+  <section class="section work" id="work" aria-labelledby="work-heading">
+    <div class="container">
+      <div class="section__header">
+        <p class="label reveal">Selected Work</p>
+        <h2 class="section__title reveal" id="work-heading">Projects that<br>defined the work.</h2>
+      </div>
+
+      <div class="projects">
+
+        <article class="project project--full reveal" data-index="01" id="project-lumina">
+          <div class="project__image-wrap">
+            <div class="project__image" style="--hue-a: 260deg; --hue-b: 200deg;" aria-label="Lumina project visual">
+            </div>
+            <div class="project__hover-label">View Case Study ↗</div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__title">Lumina</h3>
+            <p class="project__desc">Brand identity & digital platform for a luxury wellness brand. Redefining calm in
+              commerce.</p>
+            <div class="project__tags">
+              <span class="tag">Brand</span>
+              <span class="tag">Web</span>
+              <span class="tag">Motion</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-row reveal">
+          <article class="project project--half" data-index="02" id="project-meridian">
+            <div class="project__image-wrap">
+              <div class="project__image" style="--hue-a: 30deg; --hue-b: 10deg;" aria-label="Meridian project visual">
+              </div>
+              <div class="project__hover-label">View ↗</div>
+            </div>
+            <div class="project__meta">
+              <h3 class="project__title">Meridian</h3>
+              <p class="project__desc">Rebranding a global fintech to feel warm, human, and trustworthy.</p>
+              <div class="project__tags">
+                <span class="tag">Identity</span>
+                <span class="tag">Product</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project project--half" data-index="03" id="project-aether">
+            <div class="project__image-wrap">
+              <div class="project__image" style="--hue-a: 140deg; --hue-b: 170deg;" aria-label="Aether project visual">
+              </div>
+              <div class="project__hover-label">View ↗</div>
+            </div>
+            <div class="project__meta">
+              <h3 class="project__title">Aether OS</h3>
+              <p class="project__desc">A spatial computing interface concept — pre-Vision Pro. Thought-leadership in
+                motion.</p>
+              <div class="project__tags">
+                <span class="tag">Concept</span>
+                <span class="tag">Motion</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="project project--full reveal" data-index="04" id="project-onyx">
+          <div class="project__image-wrap">
+            <div class="project__image" style="--hue-a: 340deg; --hue-b: 290deg;" aria-label="Onyx project visual">
+            </div>
+            <div class="project__hover-label">View Case Study ↗</div>
+          </div>
+          <div class="project__meta">
+            <h3 class="project__title">Onyx Editorial</h3>
+            <p class="project__desc">A digital magazine with motion-first storytelling. 200K readers in 6 months.</p>
+            <div class="project__tags">
+              <span class="tag">Editorial</span>
+              <span class="tag">Web</span>
+              <span class="tag">Direction</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CINEMATIC SHOWCASE ░░ -->
+  <section class="section reel" id="reel" aria-labelledby="reel-heading">
+    <div class="container">
+      <div class="section__header">
+        <p class="label reveal">Video Work</p>
+        <h2 class="section__title reveal" id="reel-heading">Cinematic<br>showcase.</h2>
+      </div>
+    </div>
+
+    <div class="reel__viewport reveal" id="reelViewport">
+      <div class="reel__track" id="reelTrack">
+
+        <!-- Reel 01 -->
+        <article class="reel__card" data-reel="01" id="reel-card-1">
+          <div class="reel__poster" style="--poster-a: 220deg; --poster-b: 260deg;">
+            <video class="reel__video" muted loop playsinline preload="none"
+              poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E">
+              <!-- Replace src with actual video files -->
+              <source src="" type="video/mp4">
+            </video>
+            <div class="reel__gradient"></div>
+            <div class="reel__overlay">
+              <div class="reel__play">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <polygon points="18,14 36,24 18,34" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="reel__info">
+            <span class="reel__index">01</span>
+            <div class="reel__meta">
+              <h3 class="reel__title">Lumina — Brand Film</h3>
+              <p class="reel__sub">Visual identity narrative</p>
+            </div>
+            <span class="reel__duration">01:42</span>
+          </div>
+        </article>
+
+        <!-- Reel 02 -->
+        <article class="reel__card" data-reel="02" id="reel-card-2">
+          <div class="reel__poster" style="--poster-a: 30deg; --poster-b: 12deg;">
+            <video class="reel__video" muted loop playsinline preload="none"
+              poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="reel__gradient"></div>
+            <div class="reel__overlay">
+              <div class="reel__play">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <polygon points="18,14 36,24 18,34" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="reel__info">
+            <span class="reel__index">02</span>
+            <div class="reel__meta">
+              <h3 class="reel__title">Meridian — Product Reveal</h3>
+              <p class="reel__sub">Fintech launch sequence</p>
+            </div>
+            <span class="reel__duration">02:18</span>
+          </div>
+        </article>
+
+        <!-- Reel 03 -->
+        <article class="reel__card" data-reel="03" id="reel-card-3">
+          <div class="reel__poster" style="--poster-a: 340deg; --poster-b: 290deg;">
+            <video class="reel__video" muted loop playsinline preload="none"
+              poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="reel__gradient"></div>
+            <div class="reel__overlay">
+              <div class="reel__play">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <polygon points="18,14 36,24 18,34" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="reel__info">
+            <span class="reel__index">03</span>
+            <div class="reel__meta">
+              <h3 class="reel__title">Onyx — Editorial Sizzle</h3>
+              <p class="reel__sub">Magazine motion identity</p>
+            </div>
+            <span class="reel__duration">00:58</span>
+          </div>
+        </article>
+
+        <!-- Reel 04 -->
+        <article class="reel__card" data-reel="04" id="reel-card-4">
+          <div class="reel__poster" style="--poster-a: 160deg; --poster-b: 190deg;">
+            <video class="reel__video" muted loop playsinline preload="none"
+              poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="reel__gradient"></div>
+            <div class="reel__overlay">
+              <div class="reel__play">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <polygon points="18,14 36,24 18,34" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="reel__info">
+            <span class="reel__index">04</span>
+            <div class="reel__meta">
+              <h3 class="reel__title">Aether — Spatial Demo</h3>
+              <p class="reel__sub">Vision Pro concept reel</p>
+            </div>
+            <span class="reel__duration">01:24</span>
+          </div>
+        </article>
+
+        <!-- Reel 05 -->
+        <article class="reel__card" data-reel="05" id="reel-card-5">
+          <div class="reel__poster" style="--poster-a: 45deg; --poster-b: 65deg;">
+            <video class="reel__video" muted loop playsinline preload="none"
+              poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E">
+              <source src="" type="video/mp4">
+            </video>
+            <div class="reel__gradient"></div>
+            <div class="reel__overlay">
+              <div class="reel__play">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <polygon points="18,14 36,24 18,34" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="reel__info">
+            <span class="reel__index">05</span>
+            <div class="reel__meta">
+              <h3 class="reel__title">Studio Reel 2026</h3>
+              <p class="reel__sub">Full portfolio montage</p>
+            </div>
+            <span class="reel__duration">03:10</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Scroll progress & controls -->
+    <div class="container">
+      <div class="reel__controls reveal">
+        <div class="reel__progress-track">
+          <div class="reel__progress-bar" id="reelProgressBar"></div>
+        </div>
+        <div class="reel__arrows">
+          <button class="reel__arrow reel__arrow--prev" id="reelPrev" aria-label="Previous reel">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M13 4l-6 6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+          <button class="reel__arrow reel__arrow--next" id="reelNext" aria-label="Next reel">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M7 4l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section class="section about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about__grid">
+
+        <div class="about__left">
+          <p class="label reveal">About</p>
+          <h2 class="section__title reveal" id="about-heading">Fewer things,<br>done extraordinarily.</h2>
+          <div class="about__portrait-wrap reveal">
+            <div class="about__portrait" aria-label="Portrait"></div>
+            <div class="about__portrait-accent" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="about__right">
+          <p class="about__bio reveal">
+            I'm a designer and developer with a sharp eye for the moments that make a brand unforgettable. My work lives
+            at the edge of aesthetics and engineering — where form doesn't just follow function, it elevates it.
+          </p>
+          <p class="about__bio--secondary reveal">
+            Formerly at Figma, Linear, and Apple. Now independent, partnering with founders and studios who refuse to
+            settle for ordinary.
+          </p>
+
+          <div class="about__pillars reveal">
+            <div class="pillar">
+              <span class="pillar__icon">◆</span>
+              <div>
+                <p class="pillar__title">Design Systems</p>
+                <p class="pillar__text">Scalable, opinionated, and built to last.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">◆</span>
+              <div>
+                <p class="pillar__title">Motion & Interaction</p>
+                <p class="pillar__text">Animation as a language, not decoration.</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <span class="pillar__icon">◆</span>
+              <div>
+                <p class="pillar__title">Brand Strategy</p>
+                <p class="pillar__text">Positioning that outlives the trend cycle.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="stack-list reveal">
+            <p class="label">Tools & Stack</p>
+            <div class="stack-grid">
+              <span>Figma</span><span>Framer</span><span>After Effects</span>
+              <span>React</span><span>Next.js</span><span>GSAP</span>
+              <span>Three.js</span><span>Webflow</span><span>Lottie</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SERVICES ░░ -->
+  <section class="section services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section__header">
+        <p class="label reveal">Services</p>
+        <h2 class="section__title reveal" id="services-heading">What I do<br>exceptionally well.</h2>
+      </div>
+
+      <div class="services__list">
+        <div class="service reveal" id="service-1">
+          <span class="service__num">01</span>
+          <div class="service__body">
+            <h3 class="service__title">Brand Identity</h3>
+            <p class="service__desc">Logo, type, colour, motion — a complete visual language built to endure.</p>
+          </div>
+          <a href="#contact" class="service__arrow" aria-label="Enquire about Brand Identity">↗</a>
+        </div>
+        <div class="service reveal" id="service-2">
+          <span class="service__num">02</span>
+          <div class="service__body">
+            <h3 class="service__title">Web Design & Development</h3>
+            <p class="service__desc">Pixel-perfect execution from Figma to production. Fast, accessible, memorable.</p>
+          </div>
+          <a href="#contact" class="service__arrow" aria-label="Enquire about Web Design">↗</a>
+        </div>
+        <div class="service reveal" id="service-3">
+          <span class="service__num">03</span>
+          <div class="service__body">
+            <h3 class="service__title">Motion Design</h3>
+            <p class="service__desc">Purposeful animation that communicates, guides, and delights — never distracts.</p>
+          </div>
+          <a href="#contact" class="service__arrow" aria-label="Enquire about Motion Design">↗</a>
+        </div>
+        <div class="service reveal" id="service-4">
+          <span class="service__num">04</span>
+          <div class="service__body">
+            <h3 class="service__title">Creative Direction</h3>
+            <p class="service__desc">Overseeing campaigns, shoots, and launches to ensure visual coherence at every
+              touchpoint.</p>
+          </div>
+          <a href="#contact" class="service__arrow" aria-label="Enquire about Creative Direction">↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TESTIMONIALS ░░ -->
+  <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <p class="label reveal">Testimonials</p>
+      <div class="testimonial-grid">
+        <blockquote class="testimonial reveal" id="testimonial-1">
+          <p class="testimonial__quote">"Working with this studio redefined what I thought was possible for our brand.
+            The final result surpassed every brief."</p>
+          <footer class="testimonial__footer">
+            <div class="testimonial__avatar" aria-hidden="true">SC</div>
+            <div>
+              <cite class="testimonial__name">Sarah Chen</cite>
+              <p class="testimonial__role">CEO, Lumina Wellness</p>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial reveal" id="testimonial-2">
+          <p class="testimonial__quote">"There's a rare quality of thinking here — design that isn't just beautiful, but
+            actually strategic."</p>
+          <footer class="testimonial__footer">
+            <div class="testimonial__avatar" aria-hidden="true">JR</div>
+            <div>
+              <cite class="testimonial__name">James Rodriguez</cite>
+              <p class="testimonial__role">Founder, Meridian Finance</p>
+            </div>
+          </footer>
+        </blockquote>
+        <blockquote class="testimonial reveal" id="testimonial-3">
+          <p class="testimonial__quote">"Every brief was a launchpad. The team pushed us further than we'd have pushed
+            ourselves — thankfully so."</p>
+          <footer class="testimonial__footer">
+            <div class="testimonial__avatar" aria-hidden="true">AL</div>
+            <div>
+              <cite class="testimonial__name">Amara Lee</cite>
+              <p class="testimonial__role">Creative Director, Onyx Media</p>
+            </div>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="section contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact__inner reveal">
+        <p class="label">Start a project</p>
+        <h2 class="contact__headline" id="contact-heading">
+          Have something<br>in mind?
+        </h2>
+        <p class="contact__sub">
+          I take on a limited number of projects each quarter.<br>
+          Let's see if we're a good fit.
+        </p>
+        <a href="mailto:hello@antigravity.studio" class="btn btn--primary btn--large contact__cta">
+          hello@antigravity.studio
+        </a>
+
+        <div class="contact__social" aria-label="Social links">
+          <a href="#" class="social-link" aria-label="Twitter / X">X (Twitter)</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="social-link" aria-label="Dribbble">Dribbble</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer__inner">
+        <p class="footer__brand">Antigravity</p>
+        <p class="footer__copy">© 2026 — All rights reserved</p>
+        <p class="footer__time" id="footerTime" aria-live="polite"></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
